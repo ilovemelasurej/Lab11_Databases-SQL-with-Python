@@ -1,0 +1,5 @@
+sql_python_lab/venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
